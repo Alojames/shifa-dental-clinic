@@ -20,7 +20,7 @@ export default function TestimonialsSection() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {TESTIMONIALS.map((review, index) => (
             <motion.div
               key={index}
@@ -28,24 +28,30 @@ export default function TestimonialsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-slate-50 p-8 rounded-[2.5rem] relative hover:bg-teal-50 transition-colors group"
+              className="bg-white p-8 rounded-[2.5rem] shadow-premium border border-slate-100 flex flex-col relative overflow-hidden group"
             >
-              <div className="absolute top-6 right-8 opacity-10 group-hover:opacity-20 transition-opacity">
-                <Quote className="h-10 w-10 text-teal-600" />
-              </div>
-              <div className="flex gap-1 mb-6">
-                {[...Array(review.rating)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
-                ))}
-              </div>
-              <p className="text-slate-600 italic leading-relaxed mb-8 relative z-10">
-                “{review.text}”
-              </p>
-              <div className="flex items-center gap-4">
-                <div className="h-10 w-10 rounded-full bg-teal-200 flex items-center justify-center font-bold text-teal-700 text-sm">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="h-14 w-14 rounded-full bg-teal-50 flex items-center justify-center font-bold text-teal-600 text-lg border border-teal-100">
                   {review.name.charAt(0)}
                 </div>
-                <div className="font-bold text-slate-900 text-sm">{review.name}</div>
+                <div>
+                   <div className="font-bold text-slate-900">{review.name}</div>
+                   <div className="flex gap-0.5 mt-0.5">
+                    {[...Array(review.rating)].map((_, i) => (
+                      <Star key={i} className="h-3 w-3 fill-amber-400 text-amber-400" />
+                    ))}
+                  </div>
+                </div>
+                <div className="ml-auto opacity-10 group-hover:rotate-12 transition-transform">
+                  <Quote className="h-10 w-10 text-teal-600" />
+                </div>
+              </div>
+              <p className="text-slate-600 leading-relaxed italic mb-6">
+                “{review.text}”
+              </p>
+              <div className="mt-auto flex items-center gap-2 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                <span className="flex h-4 w-4 items-center justify-center rounded-full bg-slate-100 text-[8px]">G</span>
+                Posted on Google
               </div>
             </motion.div>
           ))}

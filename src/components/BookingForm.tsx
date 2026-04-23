@@ -1,11 +1,11 @@
 import { motion } from 'motion/react';
-import { useState } from 'react';
+import { useState, FormEvent } from 'react';
 import { Calendar, Phone, User, Stethoscope, MessageCircle, Send } from 'lucide-react';
 
 export default function BookingForm() {
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     // Simulate submission
     setSubmitted(true);
@@ -50,11 +50,15 @@ export default function BookingForm() {
             <div className="inline-block px-4 py-1.5 mb-6 rounded-full bg-teal-500/10 text-teal-400 text-xs font-bold uppercase tracking-widest border border-teal-500/20">
               Schedule Your Visit
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-8 leading-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
               Book Your Appointment Today
             </h2>
+            <p className="text-teal-400 font-bold mb-8 flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-red-500 animate-pulse" />
+              Limited slots available – Book now to avoid waiting.
+            </p>
             <p className="text-slate-400 text-lg leading-relaxed mb-10 max-w-lg">
-              Take the first step towards a healthier and brighter smile. Schedule your visit with our expert dental team today. We'll get back to you within 24 hours.
+              Take the first step towards a healthier and brighter smile. Schedule your visit with our expert dental team today. <strong>Specialists available for consultation.</strong>
             </p>
             
             <div className="space-y-6">

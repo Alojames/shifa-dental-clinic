@@ -14,7 +14,7 @@ export const SERVICES = [
   {
     id: 'smile-designing',
     title: 'Smile Designing',
-    description: 'Enhance your smile with advanced cosmetic dental treatments designed just for you.',
+    description: 'Transform your look with advanced cosmetic dental treatments tailored for a confident and perfectly natural smile.',
     icon: Sparkles,
     path: '/services/smile-designing',
     longContent: 'Transform your smile with the best smile designing clinic in Alappuzha. We offer customized treatments including veneers, teeth whitening, and smile correction. Get a confident, natural-looking smile with our expert cosmetic dental care.'
@@ -22,7 +22,7 @@ export const SERVICES = [
   {
     id: 'root-canal',
     title: 'Root Canal Treatment',
-    description: 'Pain-free root canal procedures to save your natural teeth and relieve discomfort.',
+    description: 'Pain-free root canal treatment to save your natural teeth and eliminate discomfort for good.',
     icon: Stethoscope,
     path: '/services/root-canal',
     longContent: 'Looking for pain-free root canal treatment in Alappuzha? At Shifa Dental Clinic, we provide advanced root canal procedures that save your natural tooth and eliminate pain completely. Our expert dentists use modern techniques to ensure minimal discomfort, quick recovery, and long-lasting results.'
@@ -74,23 +74,23 @@ export const SERVICES = [
 
 export const TESTIMONIALS = [
   {
-    name: "Rahul S.",
-    text: "Friendly and experienced staff, good atmosphere and excellent service.",
+    name: "Irshad Noushad",
+    text: "Very comfortable and painless experience. Highly recommended! The doctors are experts and the clinic is spotless.",
+    rating: 5
+  },
+  {
+    name: "Safna Ashraf",
+    text: "Best dental clinic in Alappuzha. I was worried about my root canal, but it was completely painless and smooth.",
     rating: 5
   },
   {
     name: "Anjali M.",
-    text: "A reliable place for quality dental treatment.",
+    text: "A reliable place for quality dental treatment. The staff is very friendly and supportive throughout the procedure.",
     rating: 5
   },
   {
     name: "Suresh P.",
-    text: "Doctor and staff are well trained and very customer friendly.",
-    rating: 5
-  },
-  {
-    name: "Lekshmi V.",
-    text: "I had a comfortable and painless experience. Highly recommended!",
+    text: "Modern equipment and expert hands. My family has been visiting Shifa Dental for years, and they never disappoint.",
     rating: 5
   }
 ];

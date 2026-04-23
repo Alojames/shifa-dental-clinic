@@ -43,14 +43,14 @@ export default function AboutSection() {
               Your Oral Health, Our Priority
             </div>
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-8 leading-tight">
-              A Trusted Name in Alappuzha for Over <span className="text-teal-600">Advanced Dentistry</span>
+              Compassionate Care Led by <span className="text-teal-600">Experts in Dentistry</span>
             </h2>
             <div className="space-y-6 text-slate-600 mb-10 leading-relaxed">
               <p>
-                Shifa Multispeciality Dental Clinic is one of the most trusted dental clinics in Alappuzha, known for providing high-quality, painless, and patient-centered dental care.
+                Led by <strong>Dr. Hamid</strong> and a group of experienced dental professionals, our clinic is known for gentle care and modern techniques in Alappuzha.
               </p>
               <p>
-                Our team of experienced doctors and friendly staff ensure every patient feels comfortable and confident throughout their treatment journey. We use modern equipment, advanced techniques, and strict sterilization protocols to deliver safe and effective results.
+                Shifa Multispeciality Dental Clinic has been a beacon of dental excellence, providing high-quality, painless, and patient-centered care. Our mission is to restore your smile while ensuring your comfort at every step.
               </p>
             </div>
 

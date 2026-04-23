@@ -67,7 +67,10 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium uppercase tracking-widest text-slate-500">
-          <p>Shifa Multispeciality Dental Clinic © {currentYear}. All Rights Reserved.</p>
+          <div className="flex flex-col items-center md:items-start gap-2">
+            <p>Shifa Multispeciality Dental Clinic © {currentYear}. All Rights Reserved.</p>
+            <p className="normal-case tracking-normal italic text-slate-600">Designed to help patients easily book appointments and access quality dental care in Alappuzha.</p>
+          </div>
           <div className="flex gap-8">
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>

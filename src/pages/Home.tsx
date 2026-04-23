@@ -1,63 +1,24 @@
 import Hero from '../components/Hero';
+import TrustSection from '../components/TrustSection';
 import ServicesSection from '../components/ServicesSection';
 import AboutSection from '../components/AboutSection';
+import GallerySection from '../components/GallerySection';
 import TestimonialsSection from '../components/TestimonialsSection';
 import BookingForm from '../components/BookingForm';
+import FloatingActions from '../components/FloatingActions';
 import { motion } from 'motion/react';
-import { MapPin, Phone, Clock, Globe, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Clock, Globe, ArrowRight, Star } from 'lucide-react';
 import { BLOGS } from '../constants/data';
 
 export default function Home() {
   return (
     <div className="overflow-x-hidden">
       <Hero />
-      
-      {/* Local SEO / Trust Section */}
-      <section className="py-12 bg-white relative z-20 -mt-10 mb-10">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="bg-white rounded-[2rem] shadow-2xl border border-slate-100 p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="flex gap-4 items-center">
-              <div className="h-12 w-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
-                 <MapPin className="h-6 w-6" />
-              </div>
-              <div>
-                <p className="text-[10px] uppercase tracking-widest font-bold text-slate-400">Location</p>
-                <p className="text-sm font-bold text-slate-900">Mannanchery, Alappuzha</p>
-              </div>
-            </div>
-            <div className="flex gap-4 items-center">
-              <div className="h-12 w-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
-                 <Phone className="h-6 w-6" />
-              </div>
-              <div>
-                <p className="text-[10px] uppercase tracking-widest font-bold text-slate-400">Emergency</p>
-                <p className="text-sm font-bold text-slate-900">097452 25564</p>
-              </div>
-            </div>
-            <div className="flex gap-4 items-center">
-              <div className="h-12 w-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
-                 <Clock className="h-6 w-6" />
-              </div>
-              <div>
-                <p className="text-[10px] uppercase tracking-widest font-bold text-slate-400">Open Hours</p>
-                <p className="text-sm font-bold text-slate-900">Mon - Sat: 9am - 8pm</p>
-              </div>
-            </div>
-            <div className="flex gap-4 items-center">
-              <div className="h-12 w-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
-                 <Globe className="h-6 w-6" />
-              </div>
-              <div>
-                <p className="text-[10px] uppercase tracking-widest font-bold text-slate-400">Website</p>
-                <p className="text-sm font-bold text-slate-900">shifadent.com</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
+      <TrustSection />
       <AboutSection />
-
+      <GallerySection />
+      <ServicesSection />
+      
       {/* Clinic Gallery Section */}
       <section className="py-24 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -139,15 +100,15 @@ export default function Home() {
              whileInView={{ opacity: 1, y: 0 }}
              viewport={{ once: true }}
            >
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-8">Best Dental Clinic in Alappuzha</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-8 tracking-tight">Best <span className="text-teal-600">Dental Clinic in Alappuzha</span></h2>
               <div className="space-y-6 text-slate-600 leading-relaxed text-lg">
-                   <p>Looking for the best dental clinic in Alappuzha? <strong>Shifa Multispeciality Dental Clinic</strong> in Mannanchery is trusted by hundreds of patients for painless, advanced, and affordable dental treatments.</p>
-                   <p>With a 5.0-star rating and 200+ happy patients, our clinic is known for delivering high-quality care using modern technology in a safe and hygienic environment. If you’re searching for a dentist near Mannanchery or Alappuzha, Shifa Dental Clinic is your go-to destination for complete oral care.</p>
+                   <p>Searching for the best <strong>dentist in Alappuzha</strong>? <strong>Shifa Multispeciality Dental Clinic</strong> in Mannanchery is trusted by hundreds of patients for painless, advanced, and affordable dental treatments.</p>
+                   <p>Our <strong>dental clinic in Mannanchery</strong> provides specialized care in <strong>root canal Alappuzha</strong>, <strong>smile designing Kerala</strong>, and dental implants. We use modern technology in a sterile environment to ensure you get the best smile transformaton possible.</p>
               </div>
               <div className="mt-12 flex flex-wrap justify-center gap-6">
-                   {['Root Canal Specialist', 'Smile Designing', 'Dental Implants', 'Braces & Aligners'].map(spec => (
+                   {['Root Canal Specialist', 'Smile Designing', 'Dental Implants', 'Braces & Aligners', 'Pediatric Dentist'].map(spec => (
                        <div key={spec} className="flex items-center gap-3 font-bold text-slate-700 bg-slate-50 px-6 py-3 rounded-2xl border border-slate-100">
-                           <div className="h-2 w-2 rounded-full bg-teal-600" />
+                           <Star className="h-4 w-4 text-amber-500 fill-amber-500" />
                            {spec}
                        </div>
                    ))}
@@ -156,8 +117,7 @@ export default function Home() {
         </div>
       </section>
 
-      <ServicesSection />
-      
+      <TestimonialsSection />
       {/* Blog / Resources Section */}
       <section className="py-24 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4">
@@ -190,8 +150,8 @@ export default function Home() {
         </div>
       </section>
 
-      <TestimonialsSection />
       <BookingForm />
+      <FloatingActions />
     </div>
   );
 }
