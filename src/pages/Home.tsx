@@ -5,7 +5,6 @@ import AboutSection from '../components/AboutSection';
 import GallerySection from '../components/GallerySection';
 import TestimonialsSection from '../components/TestimonialsSection';
 import BookingForm from '../components/BookingForm';
-import FloatingActions from '../components/FloatingActions';
 import { motion } from 'motion/react';
 import { MapPin, Phone, Clock, Globe, ArrowRight, Star } from 'lucide-react';
 import { BLOGS } from '../constants/data';
@@ -151,7 +150,6 @@ export default function Home() {
       </section>
 
       <BookingForm />
-      <FloatingActions />
     </div>
   );
 }

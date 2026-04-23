@@ -38,34 +38,11 @@ export default function ServicesSection() {
                 <service.icon className="h-8 w-8 text-teal-600 group-hover:text-white transition-colors" />
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-4">{service.title}</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-8">
+              <p className="text-slate-600 text-sm leading-relaxed mb-4">
                 {service.description}
               </p>
-              <div className="flex items-center justify-between mt-auto pt-6 border-t border-slate-100">
-                <Link 
-                  to={service.path || `/services/${service.id}`}
-                  className="text-teal-600 font-bold text-xs uppercase tracking-wider hover:text-teal-700 active:scale-95 transition-all"
-                >
-                  Learn More
-                </Link>
-                <a 
-                  href="#booking"
-                  className="bg-teal-600 text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-teal-700 transition-all shadow-sm active:scale-95"
-                >
-                  Book Now
-                </a>
-              </div>
             </motion.div>
           ))}
-        </div>
-        
-        <div className="mt-16 text-center">
-            <Link 
-                to="/services" 
-                className="px-8 py-4 border-2 border-teal-600 text-teal-600 rounded-full font-bold hover:bg-teal-600 hover:text-white transition-all inline-block"
-            >
-                View All Services
-            </Link>
         </div>
       </div>
     </section>
